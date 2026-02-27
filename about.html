@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us </title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        .navbar ul li a {
+            text-decoration: none;
+            color: white;
+
+        }
+
+        .navbar-container {
+            background-image: linear-gradient(to right, #2b60e8, #7f4bd7, #ff5e00);
+            height: 350px;
+        }
+
+        .bg-grey {
+            height: 1100px;
+            width: 75%;
+        }
+
+        .bg-gradient-1 {
+            background-image: linear-gradient(to right, #f54ea2, #ff7676, #ff9966);
+            width: 85%;
+        }
+
+        .font-size {
+            font-size: 11px;
+        }
+
+        .font-size-1 {
+            font-size: 13px;
+        }
+
+        .border-profile {
+            border-bottom: 1px solid black;
+            width: 60%;
+            padding: 5px;
+        }
+
+        .hr-line {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+
+        .footer-ul li a {
+            text-decoration: none;
+            color: black;
+
+        }
+
+        .footer-ul li {
+            list-style: none;
+        }
+
+        .footer {
+            margin-top: 60px;
+        }
+
+        .f-s {
+            font-size: 14px;
+        }
+
+
+        .row-text {
+            width: 50%
+        }
+
+        .row-text-2 {
+            width: 50%;
+
+        }
+
+        .row-all-devices {
+            background-image: linear-gradient(to right, #2b60e8, #7f4bd7, #ff5e00);
+            width: 80%;
+            height: 440px;
+
+        }
+
+        @media (max-width:425px) {
+
+            .navbar-container {
+                height: 190px;
+            }
+
+            #m-about-mt {
+                margin-top: 10px !important;
+            }
+
+            #m-newlevel {
+                margin-top: 20px !important;
+
+            }
+
+            #m-h4 {
+                font-size: 20px;
+            }
+
+            #m-p7 {
+                font-size: 14px !important;
+            }
+
+            #m-img-h {
+                height: 200px;
+                width: 350px;
+            }
+
+            #m-h5 {
+                font-size: 14px !important;
+            }
+
+            #m-p8 {
+                font-size: 14px !important;
+            }
+
+            .bg-grey {
+                height: auto;
+                width: 80% !important;
+            }
+
+            #m-p9 {
+                font-size: 25px !important;
+            }
+
+            #m-p10 {
+                font-size: 9px !important;
+            }
+
+            #m-img-h2 {
+                height: 320px;
+            }
+
+            #m-img-center {
+                display: flex !important;
+                justify-content: center !important;
+                align-items: center !important;
+            }
+
+            #grid-flex {
+                display: flex !important;
+                flex-direction: column !important;
+                justify-content: center !important;
+                align-items: center !important;
+            }
+
+            .border-profile {
+                width: 75%;
+                font-size: 16px !important;
+            }
+
+            .m-profile-h {
+                width: 300px !important;
+            }
+
+            .container-m {
+                display: flex;
+                flex-direction: column;
+                gap: 40px;
+                margin-top: 20px;
+            }
+
+            #m-device-fs {
+                font-size: 30px !important;
+
+            }
+
+            .row-all-devices {
+                height: auto;
+            }
+
+            #m-all-img {
+                height: auto;
+                margin-top: 20px;
+            }
+
+            #m-all-center {
+                display: flex !important;
+                justify-content: center !important;
+                align-items: center !important;
+            }
+
+            #m-main-logo {
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            #main-logo-h {
+                height: 50px;
+                width: 180px;
+            }
+
+            #footer-icon {
+                display: flex !important;
+                flex-direction: column !important;
+                justify-content: center !important;
+                align-items: center !important;
+
+            }
+
+        }
+
+        .mobile-menu {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            right: 0;
+            height: 100vh;
+            width: 180px;
+            background-image: linear-gradient(to right, #2b60e8, #7f4bd7, #ff5e00);
+        }
+
+        .slidebar {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-full overflow-hidden">
+        <div class="navbar-container">
+            <div class="d-flex justify-content-between p-2 p-lg-0">
+                <img src="mainlogo.png" alt="logo" class="ms-2 d-lg-none" height="25px">
+                <i onclick="showSidebar()" class="fa-solid fa-bars fs-4 d-lg-none menu-icon"
+                    style="color: #ffffff;"></i>
+            </div>
+
+
+            <div class="navbar text-light d-lg-block d-lg-flex  d-none">
+                <img src="mainlogo.png" alt="logo" class="ms-2">
+                <ul class="d-flex gap-3 list-unstyled m-2  p-2 text-center">
+                    <li class="mt-2"><a href="about.html">About Us</a></li>
+                    <div class="dropdown">
+                        <button type="button" class="btn dropdown-toggle text-light"><a href="service.html"
+                                class="text-decoration-none text-light">Service</a></button>
+                    </div>
+                    <li class="mt-2"><a href="portfolio.html">Portfolio</a></li>
+                    <div class="dropdown">
+                        <button type="button" class="btn dropdown-toggle text-light"><a href="blog.html"
+                                class="text-decoration-none text-light">Blog</a></button>
+                    </div>
+                    <li class="mt-2"><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <ul class="d-flex align-items-center mt-3 gap-3">
+                    <li class="list-unstyled"><a href="">login</a></li>
+                    <button type="button" class="btn border-light text-white me-3">Try for free</button>
+
+                </ul>
+            </div>
+
+
+
+            <!-- mobile menu bar content -->
+
+            <div class="slidebar">
+                <ul class="d-flex gap-2 list-unstyled  text-center mobile-menu d-lg-none">
+                    <div class="d-flex justify-content-end m-2">
+                        <i onclick="hideSidebar()" class="fa-solid fa-xmark fs-4 close-menu"
+                            style="color: #ffffff;"></i>
+                    </div>
+                    <li class="mt-2"><a href="about.html" class="text-decoration-none text-white">About Us</a></li>
+                    <div class="dropdown">
+                        <button type="button" class="btn dropdown-toggle text-light"><a href="service.html"
+                                class="text-decoration-none text-light">Service</a></button>
+                    </div>
+                    <li class="mt-2"><a href="portfolio.html" class="text-decoration-none text-white">Portfolio</a></li>
+                    <div class="dropdown">
+                        <button type="button" class="btn dropdown-toggle text-light"><a href="blog.html"
+                                class="text-decoration-none text-light">Blog</a></button>
+                    </div>
+                    <li class="mt-2"><a href="contact.html" class="text-decoration-none text-white">Contact</a></li>
+
+                    <ul class="d-flex flex-column align-items-center p-0 mt-2  gap-3">
+
+                        <li class="list-unstyled"><a href="" class="text-decoration-none text-white">login</a></li>
+                        <button type="button" class="btn border-light text-white me-3">Try for free</button>
+
+                    </ul>
+                </ul>
+            </div>
+            <!-- mobile menu bar content -->
+
+
+
+
+
+
+            <div style="margin-top: 50px; display: flex; flex-direction: column; gap: 15px;" id="m-about-mt">
+                <div class="text-center">
+                    <button type="button" class="btn btn-warning">About Us</button>
+                </div>
+                <div class="d-flex justify-content-center text-center text-light">
+                    <div class="w-lg-25">
+                        <h3>Building the future of finance experience</h3>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class=" container" style="margin-top: 70px;" id="m-newlevel">
+            <div class="row gap-4 justify-content-center">
+                <div class="col-lg-4 col-auto text-lg-start text-center">
+                    <h2 id="m-h4">We have taken the crypto industry to a whole new level</h2>
+                </div>
+                <div class="col-lg-6 col-auto text-lg-start text-center">
+                    <p style="font-size: 14px;" id="m-p7">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Et
+                        facere
+                        temporibus excepturi vitae
+                        iste
+                        ab
+                        voluptas odit.</p>
+
+                    <p style="font-size: 14px;" id="m-p7">Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                        Omnis
+                        inventore nisi accusantium,
+                        placeat
+                        iusto
+                        tenetur? Quam ducimus tenetur deserunt earum dolore ab minus suscipit, labore, recusandae
+                        repudiandae
+                        doloremque, voluptatibus neque.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-center mt-lg-5 mt-3">
+            <img src="2 girls img.png" alt="img" width="850px" height="400px" class="rounded-2" id="m-img-h">
+        </div>
+
+
+        <div class="d-flex justify-content-center" style="margin-top: 90px;">
+            <div class="bg-grey bg-secondary-subtle rounded-2">
+                <div class="d-flex justify-content-center p-lg-5 mt-4">
+                    <div class="col-lg-6 col-10 text-center">
+                        <h2 id="m-h4">The Best crypto features you won't find anywhere else</h2>
+                    </div>
+                </div>
+
+                <!-- <div class="container"> -->
+                <div class="row justify-content-center mt-lg-0 mt-4">
+                    <div class="col-lg-3 col-10">
+                        <div class="d-flex fs-lg-5  gap-3 align-items-center">
+                            <div class="bg-light  rounded-5">
+                                <i class="fa-solid fa-key p-3 fs-6"></i>
+                            </div>
+                            <h5 id="m-h5">Secure & Fast Payment</h5>
+                        </div>
+                        <p style="font-size: 13px;" id="m-p8">The most secure and fast Payment can be made through
+                            cryptocurrancy</p>
+                    </div>
+
+                    <div class="col-lg-3 col-10">
+                        <div class="d-flex fs-lg-5 gap-3 align-items-center">
+                            <div>
+                                <div class="bg-light  rounded-5">
+                                    <i class="fa-solid fa-chart-simple p-3 fs-6"></i>
+                                </div>
+                            </div>
+                            <h5 id="m-h5">Reports & Analytics</h5>
+                        </div>
+
+                        <p style="font-size: 13px;" id="m-p8">The most secure and fast Payment can be made through
+                            cryptocurrancy</p>
+                    </div>
+
+
+                    <div class="col-lg-3 col-10">
+                        <div class="d-flex fs-lg-5 gap-3 align-items-center">
+                            <div>
+                                <div class="bg-light  rounded-5">
+                                    <i class="fa-solid fa-paper-plane p-3 fs-6"></i>
+                                </div>
+                            </div>
+                            <h5 id="m-h5">Send & Recive anytime</h5>
+                        </div>
+                        <p style="font-size: 13px;" id="m-p8">The most secure and fast Payment can be made through
+                            cryptocurrancy</p>
+                    </div>
+                </div>
+                <!-- </div> -->
+
+
+                <div class="container d-flex justify-content-center mt-lg-4 mt-3">
+                    <div
+                        class="row justify-content-center text-lg-start text-center bg-gradient-1  rounded-4 p-lg-5  mt-lg-5 p-4">
+                        <div class="col-lg-3 ">
+                            <h4>250m</h4>
+                            <p style="font-size: 14px;">Transactions every year</p>
+                        </div>
+                        <div class="col-lg-3 ">
+                            <h4>50+</h4>
+                            <p style="font-size: 14px;">Trusted Partners</p>
+                        </div>
+                        <div class="col-lg-3">
+                            <h4>100%</h4>
+                            <p style="font-size: 14px;">Service Guaranteed</p>
+                        </div>
+                        <div class="col-lg-3">
+                            <h4>65m</h4>
+                            <p style="font-size: 14px;">Total Investors</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="row justify-content-center gap-lg-5  mt-5">
+                    <div class="col-lg-4 p-4 col" id="m-img-center">
+                        <img src="laptop-m-img.png" alt="img" class="rounded-2" height="350" id="m-img-h2">
+                    </div>
+
+                    <div class="col-lg-4 col-10 p-3">
+
+                        <p class=" fw-bold text-lg-start text-center " style="font-size: 35px;" id="m-p9">The Values
+                            that lead our company</p>
+
+
+                        <p class="font-size-1">In February of 2022, BTC reached $1.00, we achieving parity with the U.S
+                            Doller for the first time. A cryptocurrancy is a digital form of money that exchange & use
+                            of currancy.</p>
+
+                        <p class="fw-bold font-size" id="m-p10"><i class="fa-solid fa-circle-check p-1"
+                                style="color: #FFD43B;"></i>Buying & selling 250+cryptocurrancy at true cost</p>
+                        <p class="fw-bold font-size" id="m-p10"> <i class="fa-solid fa-circle-check p-1"
+                                style="color: #FFD43B;"></i>Spend with the app visa card and get up to 5% back
+                        </p>
+                        <p class="fw-bold font-size" id="m-p10"><i class="fa-solid fa-circle-check p-1"
+                                style="color: #FFD43B;"></i>Receiving rewards up to 14.5% on your crypto assets
+                        </p>
+
+                        <button type="button" class="btn btn-dark mt-3">Get Started Now</button>
+
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="row justify-content-center text-center mt-5">
+            <div class="col-lg-5 col-10">
+                <h1>Our Experts work to make life easier for customers</h1>
+            </div>
+        </div>
+
+        <div class="grid d-flex justify-content-center gap-4 mt-4" id="grid-flex">
+            <div class="d-flex flex-column justify-content-center align-items-center">
+                <img src="profile 1.png" alt="profile" class="rounded-4 m-profile-h">
+                <div class="mt-3">
+                    <h5>Kimberly Hansen</h5>
+                    <p style="font-size: 14px;" class="m-1 m-lg-2">Senior Consultant</p>
+                    <h5 class="border-profile">See Profile <i class="fa-solid fa-arrow-right fs-5"></i></h5>
+                </div>
+            </div>
+
+
+            <div class="d-flex flex-column justify-content-center align-items-center">
+                <img src="profile 2.png" alt="profile" class="rounded-4 m-profile-h">
+                <div class="mt-3">
+                    <h5>Kimberly Hansen</h5>
+                    <p style="font-size: 14px;" class="m-1 m-lg-2">Senior Consultant</p>
+                    <h5 class="border-profile">See Profile <i class="fa-solid fa-arrow-right fs-5"></i></h5>
+                </div>
+            </div>
+
+
+
+            <div class="d-flex flex-column justify-content-center align-items-center">
+                <img src="profile 3.png" alt="profile" class="rounded-4 m-profile-h">
+                <div class="mt-3">
+                    <h5>Kimberly Hansen</h5>
+                    <p style="font-size: 14px;" class="m-1 m-lg-2">Senior Consultant</p>
+                    <h5 class="border-profile">See Profile <i class="fa-solid fa-arrow-right fs-5"></i></h5>
+                </div>
+
+            </div>
+
+
+
+            <div class="d-flex flex-column justify-content-center align-items-center">
+                <img src="profile 4.png" alt="profile" class="rounded-4 m-profile-h">
+                <div class="mt-3">
+                    <h5>Kimberly Hansen</h5>
+                    <p style="font-size: 14px;" class="m-1 m-lg-2">Senior Consultant</p>
+                    <h5 class="border-profile">See Profile <i class="fa-solid fa-arrow-right fs-5"></i></h5>
+                </div>
+            </div>
+        </div>
+
+        <div class="row text-center text-dark p-3 mt-5">
+            <p>Trusted by nearly 50+ paying customers</p>
+            <!-- <div class="container"> -->
+            <div class="container container-m  mt-lg-3 d-flex">
+                <div class="col">
+                    <img src="img9.png" alt="img">
+                </div>
+
+                <div class="col">
+                    <img src="img8.png" alt="img">
+                </div>
+
+                <div class="col">
+                    <img src="Page-1.png" alt="img">
+                </div>
+
+
+                <div class="col">
+                    <img src="Logo.png" alt="img">
+                </div>
+
+                <div class="col">
+                    <img src="img10.png" alt="img">
+                </div>
+            </div>
+            <!-- </div> -->
+
+        </div>
+        <div class="hr-line">
+            <hr style="width: 20%;">
+        </div>
+
+
+
+        <div class="row d-flex justify-content-center" style="margin-top: 90px;">
+            <div class="row justify-content-center row-all-devices text-light rounded-2">
+                <div class="col-lg-7 col-12 p-lg-5">
+                    <h1 style="font-size: 50px;" id="m-device-fs" class="text-lg-start text-center mt-4 mt-lg-0">
+                        Mobirito is available for all devices</h1>
+
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur doloremque laborum sit
+                        temporibus in nulla cumque, dignissimos officia aliquam quae!</p>
+
+                    <div class="mt-lg-5">
+                        <p class="text-lg-start text-center">Download Now On:</p>
+                        <div class="d-flex gap-lg-3 gap-2">
+                            <img src="available-on-the-app-store-logo-black-and-white.png" alt="app store logo"
+                                height="50px" width="150px">
+                            <img src="1664287128google-play-store-logo-png.png" alt="app store logo" height="50px"
+                                width="150px">
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-6 d-flex justify-content-end align-items-end" id="m-all-center">
+                    <img src="sss-removebg-preview.png" alt="img" height="320px" id="m-all-img">
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="container" style="margin-top: 100px;">
+            <div class="footer">
+                <div class="d-flex justify-content-center">
+                    <div class="row justify-content-center">
+                        <div class="row ms-1">
+                            <div class="col-lg-4 col-12" id="m-main-logo">
+                                <img src="mainlogo.png" alt="logo" class="bg-dark rounded-3 p-1" height="30px"
+                                    width="100px" id="main-logo-h">
+                                <p class="f-s">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias nam
+                                    dolorem
+                                    excepturi ipsam magni mollitia?</p>
+                            </div>
+
+                            <div class="col-lg-2  col-6 footer-ul d-flex justify-content-center">
+                                <ul class="d-flex  flex-column gap-1">
+                                    <h4>Home</h4>
+                                    <li><a href="">Product</a></li>
+                                    <li><a href="">Priceing</a></li>
+                                    <li><a href="">Business</a></li>
+                                    <li><a href="">Enterprise</a></li>
+                                    <li><a href="">customer Success</a></li>
+                                </ul>
+                            </div>
+
+
+                            <div class="col-lg-2 col-6 footer-ul d-flex justify-content-center">
+                                <ul class="d-flex  flex-column gap-1">
+                                    <h4>About Us</h4>
+                                    <li><a href="">Product</a></li>
+                                    <li><a href="">Priceing</a></li>
+                                    <li><a href="">Business</a></li>
+                                    <li><a href="">Enterprise</a></li>
+                                    <li><a href="">customer Success</a></li>
+                                </ul>
+                            </div>
+
+
+                            <div class="col-lg-2 col-6 footer-ul d-flex justify-content-center">
+                                <ul class="d-flex  flex-column gap-1">
+                                    <h4>Rescources</h4>
+                                    <li><a href="">Product</a></li>
+                                    <li><a href="">Priceing</a></li>
+                                    <li><a href="">Business</a></li>
+                                    <li><a href="">Enterprise</a></li>
+                                    <li><a href="">customer Success</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="col-lg-2 col-6 footer-ul d-flex justify-content-center">
+                                <ul class="d-flex  flex-column gap-1">
+                                    <h4>Tutorial</h4>
+                                    <li><a href="">Product</a></li>
+                                    <li><a href="">Priceing</a></li>
+                                    <li><a href="">Business</a></li>
+                                    <li><a href="">Enterprise</a></li>
+                                    <li><a href="">customer Success</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="container border-top border-secondary-subtle mt-5">
+            <div class="d-flex justify-content-between" id="footer-icon">
+                <div class="d-flex gap-3 fs-lg-3 fs-1 p-3">
+                    <i class="fa-brands fa-square-facebook"></i>
+                    <i class="fa-brands fa-square-twitter"></i>
+                    <i class="fa-brands fa-square-instagram"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+
+
+                <div class="d-flex gap-3 p-3">
+                    <p>Affiliate Program</p>
+                    <ul class="d-flex gap-5">
+                        <li><a href="" class="text-decoration-none text-dark">Terms</a></li>
+                        <li><a href="" class="text-decoration-none text-dark">Privace Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+
+        <div>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente illum cum delectus iure enim ipsa sequi,
+            ullam cupiditate deserunt modi!
+
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa asperiores rem magni nostrum? Laborum quidem
+            sequi asperiores placeat ad harum ullam illo reprehenderit atque labore? Aliquam ipsum est dolore ratione
+            sunt asperiores amet velit culpa laboriosam. Commodi accusamus, totam, laudantium voluptatem expedita modi
+            distinctio reiciendis, nihil deleniti perferendis vitae. Quo nemo accusamus optio quaerat perspiciatis
+            eligendi provident, sunt deserunt non soluta recusandae? Ullam porro molestias, labore optio cum odio quidem
+            non natus dolorum ab temporibus sequi qui ea ipsam vero corrupti consequatur repellendus velit praesentium
+            quis laborum sed. Accusamus aut placeat voluptates ullam sapiente ea quam quod deserunt cum cumque.
+        </div>
+
+
+        <div>
+            <h1>This is Demo code for graphite tools</h1>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Placeat ratione delectus magni adipisci dicta
+            nulla eum expedita minima accusantium suscipit.
+            <h2>Finish Code</h2>
+        </div>
+
+        <h1>HELLO TEST 123</h1>
+
+
+        <h1>New Update</h1>
+
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem recusandae accusamus facilis fugit, illo deserunt
+        molestiae nemo magnam veniam quidem at eaque possimus ducimus totam modi aut error accusantium optio, velit
+        praesentium. Maiores dolorum, voluptas hic architecto ex perferendis delectus aliquid recusandae distinctio
+        explicabo beatae dolor harum eos impedit deleniti eveniet, labore esse, aspernatur provident necessitatibus.
+        Corporis tempore animi esse alias voluptatibus placeat quae autem. Fugiat architecto delectus recusandae
+        corporis rem minima quae eaque asperiores odit enim cupiditate beatae reprehenderit, porro totam. Adipisci harum
+        nobis similique, facere dignissimos vero molestias ex non rem, neque, nam perspiciatis? Possimus accusamus vitae
+        aliquid!
+
+        <h1>New Update</h1>
+
+        git status
+        git add .
+        git commit -m "message"
+        git push
+
+
+        git checkout main
+        git pull
+        git merge 02-27-add_activity_feed_api
+        git push
+
+
+    </div>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+
+    <script>
+        $(document).ready(function showSidebar() {
+            $('.menu-icon').click(function () {
+                $('.slidebar').slideToggle();
+            });
+
+            $('.close-menu').click(function () {
+                $('.slidebar').slideToggle();
+            });
+        });
+    </script>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
